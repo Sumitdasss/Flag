@@ -1,0 +1,309 @@
+.main{
+    height: 1400px;
+    width: 1200px;
+    background-color: blueviolet;
+    position: relative;
+    
+}
+.one{
+    height: 50px;
+    width: 250px;
+    background-color: orange;
+    
+}
+.two{
+    height: 50px;
+width: 250px;
+background-color: white;
+position: relative;
+}
+.two img{
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 50px;
+    height: 50px;
+
+}
+
+.three{
+     height: 50px;
+width: 250px;
+background-color: green;
+}
+.one1{
+    width:250px;
+    height: 170px;
+    background-color: blue;
+    position: relative;
+}
+.one2{
+    width: 232px;
+    height: 35px;
+    background-color: white;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    position: absolute;
+  
+    
+    
+}
+.one3{
+    width: 232px;
+    height: 15px;
+    background-color: red;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    position: absolute;
+
+}
+.one4{
+    width: 35px;
+    height: 170px;
+    background-color: white;
+
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    transform: translate(-50%,-50%);
+    
+}
+.one5{
+    width: 15px;
+    height: 170px;
+    background-color:red ;
+    
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    transform: translate(-50%,-50%);
+}
+.start1{width:250px;
+    height: 170px;
+    background-color:green;
+    position: relative;
+}
+.start1 img{
+     width: 100%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 150px;
+    height: 150px;
+}
+.start2{
+     width:250px;
+    height: 170px;
+    background-color: white;
+    position: relative;
+}
+.three1{
+     width:200px;
+    height: 170px;
+    background-color: green;
+    position:absolute;
+    top: 0;
+    right: 0;
+}
+.three1 img{
+     width: 100%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 150px;
+    height: 150px;
+}
+.start20{
+    display: flex;
+    column-gap: 5px;
+}
+.start25{
+    width:250px;
+    height: 150px;
+    background-color: blue;
+    position: relative;
+}
+.start21{ width:250px;
+    height: 170px;
+    background-color: red;
+    position: relative;
+}
+   .start21 img{
+     width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+      width: 150px;
+    height: 150px;
+
+   }
+   .four1{ width:250px;
+    height: 170px;
+    background-color: white;
+    position: relative;
+
+   }
+   .four2{
+     width:80px;
+    height: 80px;
+    background-color: blue;
+    position: absolute;
+    top: 0;
+    left: 0;
+   }
+   .four3{
+     width:170px;
+    height: 10px;
+    background-color: red;
+    position: absolute;
+    top: 0;
+    right: 0;
+   }
+   .start30{
+ column-gap: 10px;
+
+   }
+   .four4{
+     width:170px;
+    height: 10px;
+    background-color: red;
+    position: absolute;
+    top: 10%;
+    right: 0;
+    
+    
+   }
+   .four5{ width:170px;
+    height: 10px;
+    background-color: red;
+    position: absolute;
+    top: 20%;
+    right: 0;
+
+   }
+   .four6{
+    width:170px;
+    height: 10px;
+    background-color: red;
+    position: absolute;
+    top: 30%;
+    right: 0;
+   }
+   .four7{
+    width:170px;
+    height: 10px;
+    background-color: red;
+    position: absolute;
+    top: 40%;
+    right: 0;
+   }
+   .four8{
+     width:250px;
+    height: 10px;
+    background-color: red;
+    position: absolute;
+    top: 50%;
+    right: 0;
+   }
+   .four9{
+     width:250px;
+    height: 10px;
+    background-color: red;
+    position: absolute;
+    top: 60%;
+    right: 0;
+   }
+   .four10{ width:250px;
+    height: 10px;
+    background-color: red;
+    position: absolute;
+    top: 70%;
+    right: 0;
+
+   }
+   .four11{
+    width:250px;
+    height: 10px;
+    background-color: red;
+    position: absolute;
+    top: 80%;
+    right: 0;
+    
+   }
+   .four12{
+    width:250px;
+    height: 10px;
+    background-color: red;
+    position: absolute;
+    top: 90%;
+    right: 0;
+   }
+   .four2 img{
+      width: 100%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 80px;
+    height: 80px;
+   }
+   .five1{
+width:250px;
+    height: 170px;
+    background-color: white;
+    position: relative;   
+
+   }
+.start31{
+    display: flex;
+    column-gap: 10px;
+    
+}
+.five2{
+    height: 56.5px;
+    width: 250px;
+    background-color: black; 
+    
+}
+.five3{
+   height: 56.5px;
+    width: 250px;
+    background-color: white; 
+ clip-path: polygon(50% 0%, 0% 100%, 100% 100%);  position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 170px; /* ত্রিভুজ কতটা ভেতরে যাবে */
+    background: #CE1126;
+
+  display: flex;
+ rotate: calc(90deg);
+  
+}
+.five4{
+    height: 56.5px;
+    width: 250px;
+    background-color: green; 
+    
+}
+
+
+   
+
+
+
+
+
+       
+
+   
+
+
+
+
